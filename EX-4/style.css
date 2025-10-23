@@ -1,0 +1,79 @@
+
+body {
+  background-color: #ecf0f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.card {
+  background: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #9b59b6;
+  margin-bottom: 10px;
+}
+
+
+.role {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+  font-size: 14px;
+  color: #34495e;
+}
+
+
+.bio {
+  color: #7f8c8d;
+  font-size: 13px;
+  margin: 15px 0;
+  line-height: 1.4;
+}
+
+
+.social-icons a {
+  text-decoration: none;
+  font-size: 18px;
+  margin: 0 5px;
+}
+
+
+.btn {
+  background: #9b59b6;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.btn:hover {
+  background: white;
+  color: #9b59b6;
+  border: 2px solid #9b59b6;
+}
